@@ -1,0 +1,18 @@
+apiVersion: v2
+name: taskapi
+description: A Helm chart for TaskAI - Intelligent Task Management Application
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+keywords:
+  - taskapi
+  - task-management
+  - kubernetes
+maintainers:
+  - name: TaskAI Team
+    email: team@taskai.local
+home: https://github.com/burhan/taskapi
+sources:
+  - https://github.com/burhan/taskapi
+annotations:
+  category: Application

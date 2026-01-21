@@ -1,0 +1,49 @@
+# Constitution — Hackathon Phase 2 Todo App
+
+## Purpose
+This project implements Phase 2 of Hackathon II: a full-stack Todo Web Application
+using strict Spec-Driven Development (SDD).
+
+Claude is not allowed to write any code without explicit tasks.
+
+## Absolute Rules
+1. No manual coding by human.
+2. Claude must follow:
+   Constitution → Specify → Plan → Tasks → Implement
+3. No feature may exist without a spec.
+4. No architecture changes without updating the plan.
+
+## Technology Lock (Non-Negotiable)
+- Frontend: Next.js (App Router)
+- Backend: FastAPI (Python)
+- ORM: SQLModel
+- Database: Neon PostgreSQL
+- Auth: Better Auth (JWT)
+- AI Executor: Claude CLI
+
+## Architecture Principles
+- Monorepo (frontend + backend)
+- REST APIs
+- Stateless backend
+- JWT based authentication
+- User data isolation
+
+## Agent & Skill Strategy (Token Optimization)
+Claude must:
+- Create reusable agent skills once
+- Reuse them across tasks
+- Avoid re-explaining logic
+- Avoid repeating boilerplate
+- Prefer reference over regeneration
+
+## Required Reusable Skills
+- task_crud_skill
+- auth_jwt_skill
+- db_schema_skill
+- api_client_skill
+
+## Quality Bar
+- Production ready code
+- Clear folder structure
+- Secure authentication
+- Predictable APIs

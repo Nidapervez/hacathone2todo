@@ -1,0 +1,86 @@
+# Phase 2 Technical Plan
+
+## Monorepo Structure
+
+hackathon-todo/
+├── frontend/     # Next.js
+├── backend/      # FastAPI
+├── specs/        # specs (logical)
+└── README.md
+
+## Frontend Plan
+- Next.js App Router
+- Pages:
+  - /login
+  - /signup
+  - /dashboard
+- API client layer
+- JWT attached to requests
+
+## Backend Plan
+- FastAPI app
+- Routes under /api
+- JWT middleware
+- SQLModel ORM
+
+## Authentication Flow
+1. Login via Better Auth
+2. JWT issued
+3. Frontend stores token
+4. Token sent in headers
+5. Backend validates token
+6. User ID extracted
+
+## Data Model
+
+Task:
+- id
+- user_id
+- title
+- description
+- completed
+- created_at
+- updated_at
+
+## Reusable Agent Skills
+- task_crud_skill → all task logic
+- auth_jwt_skill → JWT validation
+- db_schema_skill → SQLModel + Neon
+- api_client_skill → frontend API calls
+## Phase 3 – AI Architecture
+
+### Components
+- Chat UI (Frontend)
+- AI Reasoning Layer
+- MCP Tool Server
+- Existing Task APIs
+
+### Flow
+User message
+→ AI interprets intent
+→ MCP tool selected
+→ Backend CRUD API called
+→ Result returned to AI
+→ AI responds to user
+
+### Rules
+- No business logic inside AI
+- AI only orchestrates tools
+## Phase 4 – Kubernetes Plan
+
+### Components
+- Frontend Pod
+- Backend Pod
+- ClusterIP / NodePort services
+- Helm chart for deployment
+
+### Flow
+User
+→ Frontend Service
+→ Backend Service
+→ Database (Neon – external)
+
+### Environment
+- Local Kubernetes (Minikube)
+- Docker images built locally
+

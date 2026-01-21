@@ -1,0 +1,87 @@
+# Phase 2 Tasks
+
+## T-001 Monorepo Setup
+- Create frontend and backend folders
+- Initialize Next.js in frontend/
+- Initialize FastAPI in backend/
+
+## T-002 Database Schema
+- Create backend/models/task.py with SQLModel
+- Configure Neon PostgreSQL connection in backend/database.py
+- Create backend/schemas/task.py for Pydantic schemas
+
+## T-003 Authentication
+- Install and configure Better Auth in backend/auth.py
+- Create JWT validation middleware in backend/middleware/jwt.py
+- Create user model in backend/models/user.py
+
+## T-004 Backend APIs
+- Create backend/api/tasks.py with all CRUD routes
+- Implement POST /api/tasks
+- Implement GET /api/tasks
+- Implement PUT /api/tasks/{id}
+- Implement DELETE /api/tasks/{id}
+- Implement PATCH /api/tasks/{id}/complete
+
+## T-005 Frontend UI
+- Create frontend/src/app/login/page.tsx
+- Create frontend/src/app/signup/page.tsx
+- Create frontend/src/app/dashboard/page.tsx
+- Create frontend/src/components/TaskList.tsx
+- Create frontend/src/components/TaskForm.tsx
+- Implement api client in frontend/src/lib/api.ts
+
+## T-006 Security Enforcement
+- Add user ownership checks in all task endpoints
+- Return proper HTTP errors (401, 403, 404)
+- Validate JWT in all protected routes
+
+## Phase 3 Tasks
+
+## T-007 Chat UI
+- Chat input
+- Message history
+- Send message to AI endpoint
+
+## T-008 AI Chat Endpoint
+- /api/chat endpoint
+- Accepts user message + JWT
+
+## T-009 MCP Tool Definitions
+- add_task
+- update_task
+- delete_task
+- list_tasks
+
+## T-010 AI ↔ Tool Integration
+- Map intents to tools
+- Execute tools with user context
+
+## T-011 Security Enforcement
+- AI actions scoped to user
+- Reject unauthorized tool calls
+# Phase 4 Tasks
+
+## T-012 Dockerize Backend
+- Create backend Dockerfile
+- Expose API port
+
+## T-013 Dockerize Frontend
+- Create frontend Dockerfile
+- Build Next.js app
+
+## T-014 Kubernetes Manifests
+- Backend deployment
+- Frontend deployment
+- Services
+
+## T-015 Helm Chart
+- Chart.yaml
+- values.yaml
+- Templates for deployments
+
+## T-016 Local Deployment
+- Run on Minikube
+- Verify services
+
+

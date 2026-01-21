@@ -1,0 +1,80 @@
+# Phase 2 Specification — Todo Web Application
+
+## User Role
+Authenticated User
+
+## User Journeys
+
+### Authentication
+- User can sign up
+- User can sign in
+- User receives JWT
+- User stays logged in
+
+### Task Management
+- User can create tasks
+- User can view task list
+- User can update tasks
+- User can delete tasks
+- User can mark tasks complete/incomplete
+
+## Functional Requirements
+
+### Task Rules
+- Title is required
+- Description is optional
+- Task belongs to one user
+- Task has completion status
+
+### Security Rules
+- JWT required for all APIs
+- User can only access own tasks
+- Unauthorized access returns 401
+
+## Acceptance Criteria
+
+### Create Task
+- Task stored in database
+- Task visible immediately
+
+### View Tasks
+- Only user's tasks shown
+
+### Update/Delete
+- Only owner can modify
+
+### Auth
+- Invalid token → 401
+
+## Phase 3 – AI Chat Interaction
+
+### AI Capabilities
+- User can manage tasks via natural language
+- User can create, update, delete, and list tasks via chat
+- AI must convert user messages into structured actions
+
+### Constraints
+- AI must not access database directly
+- AI must use defined tools only
+- AI responses must reflect real task state
+
+### Acceptance Criteria
+- Chat actions affect the same tasks as Phase 2 UI
+- Unauthorized actions are rejected
+## Phase 4 – Deployment
+
+### Requirements
+- Application must run in containers
+- Services must be deployed using Kubernetes
+- System must be reproducible locally
+
+### Constraints
+- No hardcoded secrets
+- Config via environment variables
+- Backend and frontend deployed separately
+
+### Acceptance Criteria
+- App runs via Kubernetes
+- Backend reachable via service
+- Frontend accessible in browser
+

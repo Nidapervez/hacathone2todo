@@ -1,0 +1,35 @@
+{{- if .Values.networkPolicy.enabled }}
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ include "taskapi.fullname" . }}-network-policy
+  namespace: {{ .Values.namespace }}
+  labels:
+    {{- include "taskapi.labels" . }}
+spec:
+  podSelector:
+    matchLabels:
+      {{- include "taskapi.selectorLabels" . }}
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+  - from:
+    - namespaceSelector: {}
+    - podSelector:
+        matchLabels:
+          {{- include "taskapi.selectorLabels" . }}
+  egress:
+  - to:
+    - namespaceSelector: {}
+    - podSelector:
+        matchLabels:
+          {{- include "taskapi.selectorLabels" . }}
+    ports:
+    - protocol: TCP
+      port: 5432
+    - protocol: TCP
+      port: 443
+    - protocol: TCP
+      port: 80
+{{- end }}
