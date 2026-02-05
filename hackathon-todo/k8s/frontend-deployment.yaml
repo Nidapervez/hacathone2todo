@@ -19,8 +19,8 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: taskapi-frontend:latest
-        imagePullPolicy: Never
+        image: localhost:5000/taskapi-frontend:latest
+        imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 3000
           name: web

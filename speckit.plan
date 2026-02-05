@@ -84,3 +84,25 @@ User
 - Local Kubernetes (Minikube)
 - Docker images built locally
 
+## Phase 5 – Operational Plan
+
+### Focus Areas
+- Monitoring
+- Health verification
+- Stability checks
+- Documentation
+
+### Monitoring Strategy
+- Use Kubernetes pod status
+- Use container logs
+- Observe restart behavior
+
+### Stability Strategy
+- Verify pod restarts
+- Verify service availability
+- Verify scaling behavior
+
+### Documentation Strategy
+- Describe system behavior
+- Describe recovery process
+- Describe deployment state

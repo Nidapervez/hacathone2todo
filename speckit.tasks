@@ -83,5 +83,27 @@
 ## T-016 Local Deployment
 - Run on Minikube
 - Verify services
+# Phase 5 Tasks
+
+## T-017 Health Verification
+- Verify pod readiness
+- Verify pod liveness
+
+## T-018 Logging Verification
+- Access backend logs
+- Access frontend logs
+
+## T-019 Failure Recovery Check
+- Simulate pod restart
+- Verify auto-recovery
+
+## T-020 Scaling Check
+- Increase backend replicas
+- Verify system still works
+
+## T-021 Documentation Finalization
+- Update README
+- Describe architecture
+- Describe operational flow
 
 

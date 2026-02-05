@@ -29,3 +29,12 @@ app.include_router(chat_router)
 @app.get("/")
 def read_root():
     return {"message": "Todo API is running"}
+
+@app.get("/api/health")
+def health_check():
+    """Health check endpoint for Kubernetes liveness and readiness probes"""
+    return {
+        "status": "healthy",
+        "service": "Todo API",
+        "version": "1.0.0"
+    }

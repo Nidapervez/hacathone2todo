@@ -19,8 +19,8 @@ spec:
     spec:
       containers:
       - name: backend
-        image: taskapi-backend:latest
-        imagePullPolicy: Never
+        image: localhost:5000/taskapi-backend:latest
+        imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8000
           name: api

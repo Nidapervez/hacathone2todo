@@ -78,3 +78,25 @@ Authenticated User
 - Backend reachable via service
 - Frontend accessible in browser
 
+## Phase 5 – Monitoring, Stability & Readiness
+
+### Objectives
+- Demonstrate system stability
+- Demonstrate observability
+- Demonstrate readiness for real usage
+
+### Functional Scope
+- No new features
+- No code changes
+- No API changes
+
+### Requirements
+- Application health must be observable
+- System behavior must be explainable
+- Deployment must be verifiable
+
+### Acceptance Criteria
+- Application runs consistently
+- Backend recovers from failure
+- Logs are accessible
+- System configuration is clean

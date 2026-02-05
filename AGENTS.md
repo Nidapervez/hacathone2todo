@@ -152,4 +152,28 @@ db_schema_agent
 - Skill: local_cluster_skill
 - Runs Minikube deployment
 - Task: T-016
+## Agent: monitoring_agent
+- Skill: health_observation_skill
+- Verifies pod health and status
+- Task: T-017
+
+## Agent: logging_agent
+- Skill: log_inspection_skill
+- Inspects application logs
+- Task: T-018
+
+## Agent: stability_agent
+- Skill: failure_recovery_skill
+- Verifies auto-restart behavior
+- Task: T-019
+
+## Agent: scaling_agent
+- Skill: replica_management_skill
+- Verifies scaling behavior
+- Task: T-020
+
+## Agent: documentation_agent
+- Skill: system_documentation_skill
+- Finalizes documentation
+- Task: T-021
 
